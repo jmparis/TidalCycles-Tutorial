@@ -1,0 +1,7 @@
+d1 $ sound "pluck:0 latibro:5 industrial:30 pluck:5 industrial:21 diphone:1 latibro:4 industrial:14"
+
+d2 $ sound "hh hh hh hh hh hh hh hh"
+
+d3 $ sound "rave arp:0"
+
+d3 silence
